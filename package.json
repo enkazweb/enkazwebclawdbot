@@ -1,0 +1,18 @@
+{
+  "name": "enkazwebclawdbot",
+  "version": "1.0.0",
+  "description": "Autonomous OpenClaw agent skills and scripts for Base chain",
+  "type": "module",
+  "scripts": {
+    "rpc-check": "node agent-skills/scripts/base-rpc-check.mjs",
+    "price": "node agent-skills/scripts/base-price.mjs"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/enkazweb/enkazwebclawdbot.git"
+  }
+}
